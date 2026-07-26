@@ -1,6 +1,6 @@
 # TaxTrace
 
-Built for the AI Engineer case study. All 10 challenges are in here — some screens are polished, some are rough, all of them are clickable and wired to real (fake) data.
+
 
 ---
 
